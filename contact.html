@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web site MyResume</title>
+    <style>
+        .contact-info {
+            margin-left: 5%;
+            margin-right: 50%;
+            padding: 10px 20px;
+            outline: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        .input-info {
+            /* outline: auto; */
+            width: 80%;
+            padding: 8px;
+            margin-top: 10px;
+        }
+        #user-info {
+            /* border: 1px solid #ccc; */
+            border-radius: 4px;
+            width: 95%;
+        }
+        #user-email {
+            /* border: 1px solid #ccc; */
+            border-radius: 4px;
+            width: 95%;            
+        }   
+        #user-gender {
+            /* border: 1px solid #ccc; */
+            border-radius: 4px;
+            width: 95%;
+        }
+        #user-msg {
+            /* border: 1px solid #ccc; */
+            border-radius: 4px;
+            width: 95%;
+        }
+        .button-container {
+            margin-top: 50px;
+        }
+
+        /* Basic styling to make the button look good */
+        .go-home-button, .clear-button {
+            padding: 5px 20px;
+            background-color: silver; /* Green background for this example */
+            color:black;
+            border: none;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .go-home-button:hover {
+            background-color:gray; /* Darker green on hover */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="./index.html">Home |</a> 
+        <a href="./education.html">Education |</a>
+        <a href="./work.html">Work Experience |</a>
+        <span>Contact</span>
+    </header>
+    <hr>
+    <h1>Contact Me</h1>
+    <div class="contact-info">
+        <p class="input-info">Enter your info...</p>
+        <form class="input-info" action="/" method="get">
+            <label for="user-info">Your Name</label><br>
+            <input id="user-info" type="text"><br><br>
+
+            <label for="user-email">Your Email</label><br>
+            <input id="user-email" type="text"><br><br>
+
+            <label for="user-gender">Your Gender</label><br>
+            <select id="user-gender" name="gender">
+                <option value="" disabled selected>-- Select Gender --</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select><br><br>
+
+            <label for="user-msg">Message</label><br>
+            <textarea id="user-msg" rows="10" cols="50"></textarea><br><br>
+
+            <div class="button-group">
+                <!-- Button to navigate to home page (using <a> tag styled as a button) -->
+                <button type="submit" class="go-home-button">Send</button>
+                <!-- For a real home page, replace "/" with your actual home URL, e.g., "/index.html" or "https://yourwebsite.com" -->
+
+                <!-- Button to clear text information -->
+                <button type="reset" class="clear-button">Clear</button>
+            </div>
+
+        </form>
+    </div>
+</body>
+</html>
+
+
+
+
+
